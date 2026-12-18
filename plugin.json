@@ -1,0 +1,17 @@
+{
+  "name": "dat-chart-selection-truthful-viz",
+  "displayName": "Selecting Honest Chart Types and Avoiding Misleading Axes (Chọn loại biểu đồ trung thực và tránh bóp méo trục tọa độ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-chart-selection-truthful-viz",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Selecting Honest Chart Types and Avoiding Misleading Axes | Chọn loại biểu đồ trung thực và tránh bóp méo trục tọa độ - Đề xuất loại biểu đồ phù hợp nhất cho từng mục tiêu so sánh",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-chart-selection-truthful-viz (Chọn loại biểu đồ trung thực và tránh bóp méo trục tọa độ) to my current task",
+    "Validate inputs and checklist for dat-chart-selection-truthful-viz"
+  ]
+}
